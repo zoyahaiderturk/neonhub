@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NeonHub | 3D Cartoons & Viral Shorts</title>
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Poppins:wght@300;400;600&display=swap');
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #07070a;
+      color: #e0e0e0;
+      overflow-x: hidden;
+    }
+    
+    .font-neon {
+      font-family: 'Orbitron', sans-serif;
+    }
+
+    .neon-text-cyan {
+      text-shadow: 0 0 10px #00f3ff, 0 0 20px #00f3ff;
+    }
+    .neon-text-pink {
+      text-shadow: 0 0 10px #ff007f, 0 0 20px #ff007f;
+    }
+    .neon-box-cyan {
+      box-shadow: 0 0 15px rgba(0, 243, 255, 0.35), inset 0 0 15px rgba(0, 243, 255, 0.15);
+    }
+    .neon-box-pink {
+      box-shadow: 0 0 15px rgba(255, 0, 127, 0.35), inset 0 0 15px rgba(255, 0, 127, 0.15);
+    }
+
+    @keyframes float3D {
+      0%, 100% { transform: translateY(0px) rotateX(0deg) rotateY(0deg); }
+      50% { transform: translateY(-10px) rotateX(3deg) rotateY(-3deg); }
+    }
+    .floating-card {
+      animation: float3D 5s ease-in-out infinite;
+    }
+  </style>
+</head>
+<body class="bg-[#07070a] text-white">
+
+  <!-- Navbar -->
+  <nav class="fixed top-0 left-0 w-full z-50 bg-[#0c0d14]/85 backdrop-blur-md border-b border-cyan-500/20 px-6 py-4">
+    <div class="max-w-7xl mx-auto flex justify-between items-center">
+      <a href="#" class="font-neon text-2xl font-black tracking-wider text-cyan-400 neon-text-cyan flex items-center gap-2">
+        <i class="fa-solid fa-play text-pink-500"></i> NEON<span class="text-pink-500">HUB</span>
+      </a>
+      <div class="hidden md:flex gap-8 text-sm font-medium">
+        <a href="#shorts" class="hover:text-cyan-400 transition-colors">Viral Shorts</a>
+        <a href="#cartoons" class="hover:text-pink-400 transition-colors">Cartoons</a>
+        <a href="#facts" class="hover:text-cyan-400 transition-colors">Fun Facts</a>
+        <a href="#socials" class="hover:text-pink-400 transition-colors">Connect</a>
+      </div>
+      <a href="https://youtube.com/@zoya-m3q" target="_blank" class="hidden sm:inline-block px-5 py-2 rounded-full border border-pink-500 text-pink-400 text-sm font-bold hover:bg-pink-500 hover:text-white transition-all shadow-[0_0_15px_rgba(255,0,127,0.4)]">
+        <i class="fa-brands fa-youtube mr-1"></i> Subscribe
+      </a>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="pt-32 pb-20 px-6 max-w-7xl mx-auto flex flex-col lg:flex-row items-center justify-between gap-12 min-h-[85vh]">
+    <div class="lg:w-1/2 space-y-6">
+      <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-cyan-950/60 border border-cyan-500/40 text-cyan-300 text-xs font-semibold uppercase tracking-wider">
+        <span class="w-2 h-2 rounded-full bg-cyan-400 animate-ping"></span> Official Hub of @zoya-m3q
+      </div>
+      <h1 class="font-neon text-4xl sm:text-6xl font-black leading-tight">
+        Enter The World Of <br>
+        <span class="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 via-pink-500 to-purple-500 neon-text-pink">
+          Neon Cartoons
+        </span>
+      </h1>
+      <p class="text-gray-400 text-base sm:text-lg max-w-xl">
+        Watch viral 3D animated shorts, trending cartoon adventures, and unlock behind-the-scenes animations curated by NeonHub.
+      </p>
+      <div class="flex flex-wrap gap-4 pt-2">
+        <a href="#shorts" class="px-7 py-3 rounded-xl bg-cyan-500 text-black font-bold font-neon text-sm hover:bg-cyan-400 transition-all shadow-[0_0_20px_rgba(0,243,255,0.6)]">
+          Watch Shorts <i class="fa-solid fa-bolt ml-1"></i>
+        </a>
+        <a href="https://youtube.com/@zoya-m3q" target="_blank" class="px-7 py-3 rounded-xl border border-pink-500 text-pink-400 font-bold font-neon text-sm hover:bg-pink-500/10 transition-all shadow-[0_0_15px_rgba(255,0,127,0.3)]">
+          YouTube Channel <i class="fa-solid fa-arrow-up-right-from-square ml-1"></i>
+        </a>
+      </div>
+    </div>
+    <div class="lg:w-1/2 flex justify-center">
+      <div class="floating-card relative w-72 sm:w-80 h-96 rounded-2xl bg-gradient-to-br from-purple-900/40 to-cyan-950/40 border border-cyan-500/40 neon-box-cyan flex flex-col items-center justify-center p-6 text-center backdrop-blur-md">
+        <div class="w-28 h-28 rounded-full bg-gradient-to-tr from-pink-500 to-cyan-400 flex items-center justify-center mb-4 shadow-[0_0_25px_rgba(0,243,255,0.7)]">
+          <i class="fa-solid fa-wand-magic-sparkles text-4xl text-black"></i>
+        </div>
+        <h3 class="font-neon text-xl font-bold text-white mb-1">NeonHub Studio</h3>
+        <p class="text-xs text-gray-300">Daily Animations & 3D Characters</p>
+        <span class="mt-4 px-3 py-1 bg-pink-500/20 border border-pink-500 rounded-md text-[11px] text-pink-300 font-semibold">Live & Active</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Viral Shorts Section -->
+  <section id="shorts" class="py-20 px-6 max-w-7xl mx-auto">
+    <div class="text-center mb-12">
+      <h2 class="font-neon text-3xl sm:text-4xl font-bold text-cyan-400 neon-text-cyan">Viral Shorts</h2>
+      <p class="text-gray-400 text-sm mt-2">Bite-sized cartoon clips packed with humor and neon effects.</p>
+    </div>
+    
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+      <!-- Short Card 1 -->
+      <div class="bg-[#10121d] border border-cyan-500/30 rounded-2xl overflow-hidden hover:scale-105 transition-all duration-300 shadow-[0_0_20px_rgba(0,243,255,0.15)] flex flex-col">
+        <div class="relative w-full aspect-[9/16] bg-black flex items-center justify-center">
+          <div class="text-center p-6">
+            <i class="fa-brands fa-youtube text-5xl text-red-500 mb-3 animate-pulse"></i>
+            <h4 class="font-neon text-sm text-white font-bold mb-2">Neon Character Run</h4>
+            <a href="https://youtube.com/@zoya-m3q" target="_blank" class="inline-block px-4 py-2 bg-cyan-500 text-black text-xs font-bold rounded-lg font-neon shadow-[0_0_10px_rgba(0,243,255,0.5)]">
+              Watch on YouTube
+            </a>
+          </div>
+        </div>
+        <div class="p-4 bg-[#0d0e17]">
+          <h3 class="font-neon text-sm font-bold text-white mb-1">Cyber Sprint: Episode 1</h3>
+          <p class="text-xs text-gray-400">Crazy 3D cartoon sprint with glowing visuals.</p>
+        </div>
+      </div>
+
+      <!-- Short Card 2 -->
+      <div class="bg-[#10121d] border border-pink-500/30 rounded-2xl overflow-hidden hover:scale-105 transition-all duration-300 shadow-[0_0_20px_rgba(255,0,127,0.15)] flex flex-col">
+        <div class="relative w-full aspect-[9/16] bg-black flex items-center justify-center">
+          <div class="text-center p-6">
+            <i class="fa-brands fa-instagram text-5xl text-pink-500 mb-3 animate-pulse"></i>
+            <h4 class="font-neon text-sm text-white font-bold mb-2">Neon Pet Adventures</h4>
+            <a href="https://instagram.com/neonhub2026" target="_blank" class="inline-block px-4 py-2 bg-pink-500 text-white text-xs font-bold rounded-lg font-neon shadow-[0_0_10px_rgba(255,0,127,0.5)]">
+              Watch on Instagram
+            </a>
+          </div>
+        </div>
+        <div class="p-4 bg-[#0d0e17]">
+          <h3 class="font-neon text-sm font-bold text-white mb-1">Neon Cat Chaos</h3>
+          <p class="text-xs text-gray-400">Funny animated character reels and antics.</p>
+        </div>
+      </div>
+
+      <!-- Short Card 3 -->
+      <div class="bg-[#10121d] border border-blue-500/30 rounded-2xl overflow-hidden hover:scale-105 transition-all duration-300 shadow-[0_0_20px_rgba(59,130,246,0.15)] flex flex-col">
+        <div class="relative w-full aspect-[9/16] bg-black flex items-center justify-center">
+          <div class="text-center p-6">
+            <i class="fa-brands fa-facebook text-5xl text-blue-500 mb-3 animate-pulse"></i>
+            <h4 class="font-neon text-sm text-white font-bold mb-2">Viral Comic Clip</h4>
+            <a href="https://www.facebook.com/share/r/1DQH2up7pS/" target="_blank" class="inline-block px-4 py-2 bg-blue-500 text-white text-xs font-bold rounded-lg font-neon shadow-[0_0_10px_rgba(59,130,246,0.5)]">
+              Watch on Facebook
+            </a>
+          </div>
+        </div>
+        <div class="p-4 bg-[#0d0e17]">
+          <h3 class="font-neon text-sm font-bold text-white mb-1">Galaxy Comedy Duel</h3>
+          <p class="text-xs text-gray-400">Futuristic comedy cartoon animation.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cartoon Episodes Section -->
+  <section id="cartoons" class="py-20 px-6 bg-[#0a0b12] border-y border-cyan-500/20">
+    <div class="max-w-7xl mx-auto">
+      <div class="text-center mb-12">
+        <h2 class="font-neon text-3xl sm:text-4xl font-bold text-pink-500 neon-text-pink">Watch Cartoons</h2>
+        <p class="text-gray-400 text-sm mt-2">Full stories, custom 3D animations, and continuous adventures.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <div class="bg-[#121422] p-6 rounded-2xl border border-pink-500/30 hover:border-pink-500 transition-all flex flex-col justify-between">
+          <div>
+            <span class="text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 bg-pink-500/20 text-pink-400 rounded-md border border-pink-500/40">Full Series Episode 01</span>
+            <h3 class="font-neon text-xl font-bold text-white mt-3 mb-2">The Glow Squad Adventures</h3>
+            <p class="text-gray-400 text-xs leading-relaxed">Join the neon cartoon crew as they navigate funny glitches and neon obstacles in this custom animated story.</p>
+          </div>
+          <div class="mt-6 flex items-center justify-between">
+            <span class="text-xs text-cyan-400 font-mono"><i class="fa-regular fa-clock mr-1"></i> Animated Series</span>
+            <a href="https://youtube.com/@zoya-m3q" target="_blank" class="px-4 py-2 bg-pink-500 hover:bg-pink-400 text-black text-xs font-bold rounded-lg font-neon transition-all">Watch Episode</a>
+          </div>
+        </div>
+
+        <div class="bg-[#121422] p-6 rounded-2xl border border-cyan-500/30 hover:border-cyan-500 transition-all flex flex-col justify-between">
+          <div>
+            <span class="text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 bg-cyan-500/20 text-cyan-400 rounded-md border border-cyan-500/40">Full Series Episode 02</span>
+            <h3 class="font-neon text-xl font-bold text-white mt-3 mb-2">Midnight City Cartoons</h3>
+            <p class="text-gray-400 text-xs leading-relaxed">A comedy-filled adventure through glowing neon pathways with eccentric cartoon characters.</p>
+          </div>
+          <div class="mt-6 flex items-center justify-between">
+            <span class="text-xs text-cyan-400 font-mono"><i class="fa-regular fa-clock mr-1"></i> Animated Series</span>
+            <a href="https://youtube.com/@zoya-m3q" target="_blank" class="px-4 py-2 bg-cyan-400 hover:bg-cyan-300 text-black text-xs font-bold rounded-lg font-neon transition-all">Watch Episode</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cartoon Fun Facts Section -->
+  <section id="facts" class="py-20 px-6 max-w-7xl mx-auto">
+    <div class="text-center mb-12">
+      <h2 class="font-neon text-3xl sm:text-4xl font-bold text-cyan-400 neon-text-cyan">Animation Facts & Trivia</h2>
+      <p class="text-gray-400 text-sm mt-2">Exciting facts about cartoon animation and design tricks.</p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div class="p-6 rounded-xl bg-[#0f111c] border border-cyan-500/30 hover:shadow-[0_0_15px_rgba(0,243,255,0.3)] transition-all">
+        <i class="fa-solid fa-cubes text-3xl text-cyan-400 mb-3"></i>
+        <h4 class="font-neon text-base font-bold text-white mb-2">3D Character Renders</h4>
+        <p class="text-xs text-gray-400">Each short features custom 3D lighting shaders designed to make colors pop on mobile OLED screens.</p>
+      </div>
+
+      <div class="p-6 rounded-xl bg-[#0f111c] border border-pink-500/30 hover:shadow-[0_0_15px_rgba(255,0,127,0.3)] transition-all">
+        <i class="fa-solid fa-palette text-3xl text-pink-400 mb-3"></i>
+        <h4 class="font-neon text-base font-bold text-white mb-2">Neon Palette</h4>
+        <p class="text-xs text-gray-400">Signature high-contrast cyan, violet, and hot magenta themes built specifically for NeonHub.</p>
+      </div>
+
+      <div class="p-6 rounded-xl bg-[#0f111c] border border-purple-500/30 hover:shadow-[0_0_15px_rgba(138,43,226,0.3)] transition-all">
+        <i class="fa-solid fa-bolt text-3xl text-purple-400 mb-3"></i>
+        <h4 class="font-neon text-base font-bold text-white mb-2">Fast Comic Timing</h4>
+        <p class="text-xs text-gray-400">Animations are paced for maximum retention with quick punchlines and visual humor.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Social Media Connect Section -->
+  <section id="socials" class="py-20 px-6 bg-[#08090f] border-t border-cyan-500/20">
+    <div class="max-w-7xl mx-auto text-center">
+      <h2 class="font-neon text-3xl sm:text-4xl font-bold text-pink-500 neon-text-pink mb-4">Connect With NeonHub</h2>
+      <p class="text-gray-400 text-sm max-w-lg mx-auto mb-12">Follow our official channels so you never miss a newly released cartoon or viral short.</p>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <!-- YouTube -->
+        <a href="https://youtube.com/@zoya-m3q" target="_blank" class="p-6 rounded-2xl bg-[#121320] border border-red-500/40 hover:border-red-500 hover:shadow-[0_0_20px_rgba(239,68,68,0.4)] transition-all flex flex-col items-center group">
+          <i class="fa-brands fa-youtube text-4xl text-red-500 mb-3 group-hover:scale-110 transition-transform"></i>
+          <h3 class="font-neon text-lg font-bold text-white">YouTube</h3>
+          <p class="text-xs text-cyan-400 font-mono mt-1 mb-1">@zoya-m3q</p>
+          <p class="text-xs text-gray-400 mb-4">Daily Shorts & Cartoons</p>
+          <span class="px-5 py-2 bg-red-600 hover:bg-red-500 text-white text-xs font-bold rounded-lg font-neon shadow-[0_0_10px_rgba(239,68,68,0.5)]">Subscribe Now</span>
+        </a>
+
+        <!-- Instagram -->
+        <a href="https://instagram.com/neonhub2026" target="_blank" class="p-6 rounded-2xl bg-[#121320] border border-pink-500/40 hover:border-pink-500 hover:shadow-[0_0_20px_rgba(236,72,153,0.4)] transition-all flex flex-col items-center group">
+          <i class="fa-brands fa-instagram text-4xl text-pink-400 mb-3 group-hover:scale-110 transition-transform"></i>
+          <h3 class="font-neon text-lg font-bold text-white">Instagram</h3>
+          <p class="text-xs text-pink-400 font-mono mt-1 mb-1">@neonhub2026</p>
+          <p class="text-xs text-gray-400 mb-4">Reels & Animation Art</p>
+          <span class="px-5 py-2 bg-pink-600 hover:bg-pink-500 text-white text-xs font-bold rounded-lg font-neon shadow-[0_0_10px_rgba(236,72,153,0.5)]">Follow on Insta</span>
+        </a>
+
+        <!-- Facebook -->
+        <a href="https://www.facebook.com/share/r/1DQH2up7pS/" target="_blank" class="p-6 rounded-2xl bg-[#121320] border border-blue-500/40 hover:border-blue-500 hover:shadow-[0_0_20px_rgba(59,130,246,0.4)] transition-all flex flex-col items-center group">
+          <i class="fa-brands fa-facebook text-4xl text-blue-400 mb-3 group-hover:scale-110 transition-transform"></i>
+          <h3 class="font-neon text-lg font-bold text-white">Facebook</h3>
+          <p class="text-xs text-blue-400 font-mono mt-1 mb-1">NeonHub Video</p>
+          <p class="text-xs text-gray-400 mb-4">Watch Latest Reel</p>
+          <span class="px-5 py-2 bg-blue-600 hover:bg-blue-500 text-white text-xs font-bold rounded-lg font-neon shadow-[0_0_10px_rgba(59,130,246,0.5)]">Watch on FB</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-8 px-6 bg-[#050508] border-t border-cyan-500/10 text-center text-xs text-gray-500">
+    <p class="font-neon text-cyan-400 mb-2">NEONHUB &copy; 2026</p>
+    <p>Official animation portal for YouTube: @zoya-m3q | Instagram: @neonhub2026</p>
+  </footer>
+
+</body>
+</html>
